@@ -1,0 +1,15 @@
+{
+  "name": "somewhat-daily-stats",
+  "version": "1.0.0",
+  "private": false,
+  "type": "module",
+  "license": "MIT",
+  "description": "A Somewhat Tasks plugin: daily & weekly productivity stats (CLI + web dashboard).",
+  "engines": { "node": ">=18" },
+  "bin": { "somewhat-stats": "cli.mjs" },
+  "scripts": {
+    "start": "node serve.mjs",
+    "stats": "node cli.mjs",
+    "test": "node test.mjs"
+  }
+}
